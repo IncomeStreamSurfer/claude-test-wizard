@@ -1,0 +1,10 @@
+{
+  "name": "test-wizard",
+  "version": "1.0.0",
+  "description": "Automated test generation and coverage optimization for unit, integration, and e2e tests",
+  "author": "IncomeStreamSurfer",
+  "license": "MIT",
+  "skills": [
+    "test-wizard"
+  ]
+}
